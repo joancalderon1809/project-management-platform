@@ -1,0 +1,11 @@
+﻿id,codigo,proyecto,descripcion,probabilidad,impacto,exposicion,nivel,respuesta,responsable,estado
+2,P02,App de seguimiento de pedidos,El alcance crece con pedidos nuevos del área comercial,5,4,20,Alto,Congelar el alcance y pasar lo nuevo a la segunda versión,Jefe de proyecto,Abierto
+8,P07,Renovación de la red de almacenes,Alza en el precio de los equipos importados,4,5,20,Alto,Cotizar proveedores alternos y comprar por lotes,Compras,Abierto
+3,P02,App de seguimiento de pedidos,Rotación en el equipo de desarrollo,4,4,16,Alto,Documentar y rotar responsabilidades,Jefe de proyecto,Abierto
+5,P04,Facturación electrónica,Cambio de requisitos tributarios,3,4,12,Medio,Revisión mensual con contabilidad,Analista funcional,Abierto
+7,P06,Tablero de ventas por sede,Datos de ventas incompletos en dos sedes,4,3,12,Medio,Validar la carga cada semana,Analista de datos,Abierto
+9,P07,Renovación de la red de almacenes,Demora en permisos para trabajar de noche,3,4,12,Medio,Tramitar con 30 días de anticipación,Supervisor de obra,Abierto
+1,P01,Migración de servidores a la nube,Corte de servicio durante el cambio de servidores,2,5,10,Medio,Migrar por etapas y ensayar la reversión,Líder de infraestructura,Abierto
+4,P03,Control de inventario con código de barras,Las etiquetas no se leen en zonas de frío,3,3,9,Medio,Probar dos materiales antes de comprar,Supervisor de almacén,Cerrado
+6,P05,Mesa de ayuda interna,Los usuarios siguen pidiendo soporte por mensaje,3,2,6,Bajo,Capacitar y cerrar el canal informal,Coordinador de soporte,Abierto
+10,P08,Automatización de conciliaciones,El banco cambia el formato del estado de cuenta,2,3,6,Bajo,Separar la lectura del archivo en un módulo,Analista funcional,Abierto
