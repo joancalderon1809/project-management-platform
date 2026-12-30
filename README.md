@@ -64,4 +64,4 @@ Cubren los cálculos con casos resueltos a mano, los permisos de cada rol, el ai
 - No hay recuperación de contraseña.
 - Los montos están en soles.
 
-Hecho con apoyo de herramientas de IA. Licencia MIT.
+Licencia MIT.
