@@ -1,0 +1,40 @@
+{
+  "name": "project-management-platform",
+  "version": "1.0.0",
+  "description": "Plataforma web para gestionar proyectos: tablero, cronograma, costos y riesgos",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "tsx watch src/server/main.ts & vite",
+    "build": "vite build && esbuild src/server/main.ts --bundle --platform=node --format=esm --packages=external --outfile=dist/server.js",
+    "build:browser": "vite build --mode browser",
+    "start": "node dist/server.js",
+    "check": "tsc"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6",
+    "lucide-react": "^1.96.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true
+}

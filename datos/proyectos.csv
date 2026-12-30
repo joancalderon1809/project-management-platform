@@ -1,9 +1,0 @@
-﻿id,codigo,nombre,area,inicio,fin_plan,presupuesto,corte,valor_planeado,valor_ganado,costo_real,avance_pct,cpi,spi,costo_estimado,sobrecosto,semaforo,decision
-1,P01,Migración de servidores a la nube,Tecnología,2026-03,2026-12,420000.0,2026-11,408240.0,400075.2,404116.36,95.3,0.99,0.98,424242.0,4242.0,Verde,Continuar según plan
-2,P02,App de seguimiento de pedidos,Comercial,2026-04,2027-01,310000.0,2026-11,277760.0,216652.8,264210.73,69.9,0.82,0.78,378049.0,68049.0,Rojo,Revisar alcance y continuidad
-3,P03,Control de inventario con código de barras,Operaciones,2026-05,2026-12,185000.0,2026-11,177050.78,180591.8,173645.96,97.6,1.04,1.02,177885.0,-7115.0,Verde,Continuar según plan
-4,P04,Facturación electrónica,Finanzas,2026-02,2026-12,240000.0,2026-11,234410.22,213313.3,229369.14,88.9,0.93,0.91,258065.0,18065.0,Ambar,Seguimiento semanal
-5,P05,Mesa de ayuda interna,Tecnología,2026-06,2027-02,96000.0,2026-11,71111.11,71111.11,70407.04,74.1,1.01,1.0,95050.0,-950.0,Verde,Continuar según plan
-6,P06,Tablero de ventas por sede,Comercial,2026-07,2027-01,74000.0,2026-11,59329.45,47463.56,47463.56,64.1,1.0,0.8,74000.0,0.0,Rojo,Reforzar equipo o mover la fecha
-7,P07,Renovación de la red de almacenes,Operaciones,2026-03,2027-02,365000.0,2026-11,307968.75,295650.0,369562.5,81.0,0.8,0.96,456250.0,91250.0,Rojo,Frenar gasto y renegociar costos
-8,P08,Automatización de conciliaciones,Finanzas,2026-08,2027-03,128000.0,2026-11,64000.0,62080.0,64000.0,48.5,0.97,0.97,131959.0,3959.0,Verde,Continuar según plan

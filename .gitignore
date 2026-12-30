@@ -1,4 +1,4 @@
-__pycache__/
-.pytest_cache/
-*.pbix.tmp
-datos/cartera.db
+node_modules
+dist
+.data
+.env
