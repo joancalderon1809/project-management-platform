@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports: ['3000:3000']
+    environment:
+      DATABASE_URL: postgres://app:app@db:5432/app
+      SEED: 'true'
+    depends_on:
+      db: { condition: service_healthy }
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: app }
+    volumes: ['data:/var/lib/postgresql/data']
+    healthcheck: { test: pg_isready -U app, interval: 3s, retries: 10 }
+volumes: { data: {} }
